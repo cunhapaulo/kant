@@ -6,6 +6,20 @@ icon: fontawesome/regular/house
 
 <span style="font-size:1.7em"> História da Filosofia Alemã: _Kant_, _Wolff_ e _Schiller_ </span>
 
+{==
+
+ATENÇÃO:
+
+Certificados já estão disponíveis para download.
+Verifique sua caixa postal do e-mail utilizado para inscrição.
+Os certificados são emitidos pelo [site de eventos Even3](https://www.even3.com.br/viii-coloquio-kant-e-o-kantismo-historia-da-filosofia-alema-kant-wolff-e-schiller-768720/).
+
+> Não deixe para depois o download gratuito do seu certificado. Após algum tempo, a emissão será cobrada pelo site.
+
+Comissão Organizadora (21.nov.2026)
+
+==}
+
 !!! note "Atenção: TRANSMISSÃO E FREQUÊNCIA"
 
     - [:fontawesome-brands-youtube:{ .youtube } Transmissão ^^ao vivo^^ pelo YouTube](transmissao.md).

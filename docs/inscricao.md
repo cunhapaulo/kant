@@ -3,7 +3,7 @@ icon: fontawesome/solid/file-signature
 ---
 
 <!-- # :fontawesome-solid-sign-in: Inscrições -->
-# :fontawesome-solid-file-signature: Inscrições
+# :fontawesome-solid-file-signature: Inscrições - {==ENCERRADAS==}
 
 <!-- As inscrições para o VIII Colóquio Kant e o Kantismo já estão **liberadas**! :material-party-popper: -->
 
